@@ -1,0 +1,93 @@
+{
+  "version": "3.2.0+codex.20261202",
+  "zip_sha256": "418971ef85c39175652cbf8e66b78541d8b72f122611a1d10307332100c021ab",
+  "installer_sha256": "c2f9ec4b1d740a74fb8554065db36a54a507be2b383c845480285c8f71023e74",
+  "plugin_files": 397,
+  "skills": [
+    "citation-management",
+    "consistency-auditor",
+    "contest-camcm",
+    "contest-computational-solver",
+    "contest-final-review",
+    "contest-paper-writing",
+    "contest-problem-and-model",
+    "contest-result-exhibits",
+    "contest-source-verification",
+    "contest-technical-translation",
+    "data-auditor-cleaner",
+    "math-modeling-championship",
+    "math-modeling-championship-max",
+    "math-modeling-championship-maxx",
+    "matlab-code-reviewer",
+    "modeling-illustration",
+    "scientific-visualization",
+    "scipilot-figure-skill"
+  ],
+  "verified_date": "2026-12-02",
+  "anonymous_browser_download": {
+    "browser": "Chrome/158.0.8127.38",
+    "bytes": 9181923,
+    "byte_for_byte_equal": true
+  },
+  "windows_x64": {
+    "installed": true,
+    "verified_plugin_files": 397,
+    "verified_skills": 18,
+    "core_tests_passed": 794,
+    "additional_skill_tests_passed": 63,
+    "extended_python_runtime": "VERIFIED",
+    "python_distributions_installed_and_imported": 23,
+    "doctor_blocking_failures": []
+  },
+  "macos": [
+    {
+      "os_version": "macOS-15.8.2-arm64-arm-64bit",
+      "architecture": "arm64",
+      "cli": "codex-cli 0.173.0",
+      "verified_plugin_files": 397,
+      "installed": true,
+      "verified_skills": 18,
+      "tests_passed": {
+        "compute": 9,
+        "uncertainty": 2,
+        "spatial_exhibits": 6
+      },
+      "office": {
+        "engine": "LibreOffice 26.8.3.1 082986e0cae7a351ff1aec9515dba3c453aec5c0",
+        "native_docx_pdf": "PASS",
+        "physical_pages_before": 3,
+        "physical_pages_after": 2,
+        "original_preserved": true
+      },
+      "extended_python_runtime": "VERIFIED",
+      "python_distributions_installed_and_imported": 23,
+      "extended_runtime_test_host_doctor_blocking": [
+        "base_suite_not_ready",
+        "base_suite:delivery:word_application_or_libreoffice"
+      ]
+    },
+    {
+      "os_version": "macOS-15.7.9-x86_64-i386-64bit",
+      "architecture": "x86_64",
+      "cli": "codex-cli 0.173.0",
+      "verified_plugin_files": 397,
+      "installed": true,
+      "verified_skills": 18,
+      "tests_passed": {
+        "compute": 9,
+        "uncertainty": 2,
+        "spatial_exhibits": 6
+      },
+      "extended_python_runtime": "VERIFIED",
+      "python_distributions_installed_and_imported": 23,
+      "extended_runtime_test_host_doctor_blocking": [
+        "base_suite_not_ready",
+        "base_suite:delivery:word_application_or_libreoffice"
+      ]
+    }
+  ],
+  "external_requirements": [
+    "Office or LibreOffice for native DOCX to PDF",
+    "Recipient credentials or licenses for connected services and commercial tools"
+  ]
+}
