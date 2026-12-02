@@ -78,6 +78,13 @@
         "uncertainty": 2,
         "spatial_exhibits": 6
       },
+      "office": {
+        "engine": "LibreOffice 26.8.3.1 082986e0cae7a351ff1aec9515dba3c453aec5c0",
+        "native_docx_pdf": "PASS",
+        "physical_pages_before": 3,
+        "physical_pages_after": 2,
+        "original_preserved": true
+      },
       "extended_python_runtime": "VERIFIED",
       "python_distributions_installed_and_imported": 23,
       "extended_runtime_test_host_doctor_blocking": [
