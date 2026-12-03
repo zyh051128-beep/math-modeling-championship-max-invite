@@ -19,7 +19,7 @@ with tempfile.TemporaryDirectory() as work:
         try:
             with urllib.request.urlopen(url,timeout=45) as res:
                 data = res.read()
-            if hashlib.sha256(data).hexdigest() == "951c3663ba7627aa688e3420a814fd75eef3bb52a9882a4472d6ec4d8eea166d":
+            if hashlib.sha256(data).hexdigest() == "3a0ab48db2d52013585992d182ef300533245d7144233abdd91033d325b14c23":
                 break
         except OSError:
             pass
@@ -39,4 +39,4 @@ with tempfile.TemporaryDirectory() as work:
 
 解压整个套件，保留目录内 MAXx-3.2.0.zip。在 Windows 双击 install-windows.cmd。在 Mac 终端中进入该目录，运行 /bin/sh ./install-macos.sh。首次准备扩展计算环境需要访问 Python 软件源。已经下载原插件 ZIP 时，可单独下载本页同目录的 install-tools.zip，解压到插件 ZIP 旁再启动。
 
-完整套件 SHA-256：ef8ab47bceac3bbec0da04d41d5ad5ed14e484fb01637d1793e2ec74d3463f93。原版插件 ZIP SHA-256：418971ef85c39175652cbf8e66b78541d8b72f122611a1d10307332100c021ab。
+完整套件 SHA-256：80bf1fbb7ae599c89b8127eff0a860c0a6e67dd81264da89a49b7ce2f86a8cee。原版插件 ZIP SHA-256：418971ef85c39175652cbf8e66b78541d8b72f122611a1d10307332100c021ab。

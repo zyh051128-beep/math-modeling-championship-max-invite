@@ -15,7 +15,7 @@ import zipfile
 
 BASE = "https://zyh051128-beep.github.io/math-modeling-championship-max-invite/go/"
 MIRROR = "https://raw.githubusercontent.com/zyh051128-beep/math-modeling-championship-max-invite/gh-pages/go/"
-KIT_SHA = "ef8ab47bceac3bbec0da04d41d5ad5ed14e484fb01637d1793e2ec74d3463f93"
+KIT_SHA = "80bf1fbb7ae599c89b8127eff0a860c0a6e67dd81264da89a49b7ce2f86a8cee"
 ZIP_SHA = "418971ef85c39175652cbf8e66b78541d8b72f122611a1d10307332100c021ab"
 def digest(blob):
     return hashlib.sha256(blob).hexdigest()
