@@ -16,6 +16,7 @@ function select(value) {
     activeToken = tokenFrom(value);
     const available = !!(window.isSecureContext && window.crypto && window.crypto.subtle);
     element("download").disabled = !(activeToken && available && manifest);
+    element("download-chat").disabled = element("download").disabled;
     if (!available) message("请在电脑上的 Edge、Chrome、Safari 或 Firefox 中打开，或使用本机 Codex 按安装步骤接收。", true);
     else if (!activeToken) {
         element("recover").open = true;
@@ -58,23 +59,32 @@ async function start() {
     } else select(location.href);
 }
 element("check").addEventListener("click",()=>select(element("invite").value));
-element("download").addEventListener("click", async () => {
-    element("download").disabled = true;
+async function downloadBundle(chat) {
+    const button = element(chat ? "download-chat" : "download");
+    element("download-chat").disabled = element("download").disabled = true;
     try {
         message("正在连接下载服务…");
-        const transfer = await readFile("./transfer.zip",manifest.transfer_bytes);
-        if (transfer.length !== manifest.transfer_bytes || await hash(transfer) !== manifest.transfer_sha256) throw new Error("下载文件校验失败，请重试。");
+        let data = manifest;
+        if (chat) {
+            const response = await fetch("./chat.json",{credentials:"omit",referrerPolicy:"no-referrer"});
+            if (!response.ok) throw new Error("暂时读取不到对话框包资料，请稍后重试。");
+            data = await response.json();
+        }
+        const transfer = await readFile(chat ? "./chat-transfer.zip" : "./transfer.zip",data.transfer_bytes);
+        if (transfer.length !== data.transfer_bytes || await hash(transfer) !== data.transfer_sha256) throw new Error("下载文件校验失败，请重试。");
         const key = await crypto.subtle.digest("SHA-256",new TextEncoder().encode("MAXx-3.2.0-invite/"+activeToken));
-        const clear = await openSealed(key,transfer.slice(manifest.offset,manifest.offset+manifest.sealed_bytes));
-        if (await hash(clear) !== manifest.kit_sha256) throw new Error("安装包校验失败，请重新下载。");
+        const clear = await openSealed(key,transfer.slice(data.offset,data.offset+data.sealed_bytes));
+        if (await hash(clear) !== data.kit_sha256) throw new Error("安装包校验失败，请重新下载。");
         const url = URL.createObjectURL(new Blob([clear],{type:"application/zip"}));
         const a = document.createElement("a");
-        a.href = url; a.download = "MAXx-3.2.0-Setup.zip"; a.textContent = "保存完整安装包";
-        const previous = element("save-link"); if (previous) previous.remove();
+        a.href = url; a.download = chat ? "MAXx-3.2.0-Chat.zip" : "MAXx-3.2.0-Setup.zip"; a.textContent = "保存完整安装包";
+        const previous = element("save-link"); if (previous) { URL.revokeObjectURL(previous.href); previous.remove(); }
         a.id = "save-link"; element("status").after(a); a.click();
         message("完整安装包已校验。如果浏览器未自动保存，请点“保存完整安装包”。");
     } catch (e) {
         message(e.name === "OperationError" ? "邀请码与安装包不匹配。请复制完整链接或重新输入邀请码。" : (e.message || "下载失败，请重试。"),true);
-    } finally { element("download").disabled = !activeToken; }
-});
+    } finally { button.disabled = !activeToken; element("download-chat").disabled = element("download").disabled = !activeToken; }
+}
+element("download").addEventListener("click",()=>downloadBundle(false));
+element("download-chat").addEventListener("click",()=>downloadBundle(true));
 start().catch(()=>{ message("无法读取邀请或版本资料。请重新打开完整链接，或请发送者转发安装包。",true); element("recover").open = true; });

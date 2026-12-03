@@ -7,8 +7,8 @@
 :root{font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif;color:#142e39;background:#f5f8f8}*{box-sizing:border-box}body{margin:0}main{max-width:760px;margin:6vh auto;padding:clamp(20px,5vw,47px);border:1px solid #d5e0df;background:#fff;border-radius:15px}h1{font-size:clamp(30px,5vw,43px);margin:0;line-height:1.2}h2{font-size:20px;margin:26px 0 4px}p{margin:8px 0}a{color:#006458}button{background:#006458;color:white;border:0;border-radius:6px;padding:12px 19px;font:inherit;font-weight:bold;cursor:pointer}button:disabled{background:#627975;cursor:default}input{font:inherit;border:1px solid #879997;border-radius:4px;padding:7px;width:100%;margin-bottom:9px}code{overflow-wrap:anywhere}#status{min-height:1.7em}#status[data-error]{color:#8e3020}details{margin-top:16px}ol{padding-left:1.5em}li{margin:6px 0}@media(max-width:600px){main{margin:0;border:0;border-radius:0;min-height:100vh}}
 </style></head>
 <body><main><h1>数模-MAXx</h1><p>3.2.0 · Windows / macOS · 18 项技能 · 397 个插件文件</p>
-<h2>下载到电脑</h2><p>下载完整套件，里面有插件、Windows 和 Mac 启动器以及中文安装说明。</p>
-<button id="download" type="button" disabled>下载完整安装包（约 9 MB）</button>
+<h2>下载后作为对话附件安装</h2><p>这个 ZIP 含完整插件，展开 skills 目录即可查看 18 项技能。在本机 Codex 对话中上传整个 ZIP，发送「请从这个附件安装数模-MAXx，验证 397 个插件文件和 18 项技能」，无需再次下载插件。</p>
+<button id="download-chat" type="button" disabled>下载对话框上传包（约 9 MB）</button>
 <p id="status" role="status" aria-live="polite">正在检查邀请链接…</p>
 <noscript>浏览器下载需要 JavaScript。电脑上的 Codex 也可以按下方安装步骤读取完整邀请链接。</noscript>
 <details id="recover"><summary>链接打不开或被聊天软件截短</summary>
@@ -18,6 +18,6 @@
 <ol><li>打开电脑上的 Codex，粘贴完整链接并发送「请在本机安装数模-MAXx，核对 397 个文件和 18 项技能」。<a href="./INSTALL.md">Codex 可读取的安装步骤</a></li>
 <li>也可在电脑上解压整个套件，阅读 <code>README.txt</code>，运行 Windows 或 macOS 启动器。已通过聊天软件收到套件时，可直接从这一步开始。</li></ol>
 <p>普通 ChatGPT 或 DeepSeek 网页聊天可以提供下载指引。要把插件装进电脑，需要在有本机文件和终端权限的 Codex 中操作，或自己在电脑运行启动器。</p>
-<details><summary>已下载旧 ZIP，或提示“环境不对”</summary><p><a href="./install-tools.zip">仅下载安装工具</a>，解压到原版插件 ZIP 旁，按说明运行。安装回执会分别列出插件文件、Python 环境和办公软件状态。第一次准备扩展计算环境需要访问 Python 软件源。</p></details>
+<details><summary>电脑安装套件、旧 ZIP 与环境提示</summary><p>也可以下载带原版插件 ZIP 的电脑安装套件，解压后运行系统对应的启动器。</p><button id="download" type="button" disabled>下载电脑安装套件（约 9 MB）</button><p>已有原版插件 ZIP 时，可<a href="./install-tools.zip">仅下载安装工具</a>，解压到原版插件 ZIP 旁，按说明运行。安装回执会分别列出插件文件、Python 环境和办公软件状态。第一次准备扩展计算环境需要访问 Python 软件源。</p></details>
 <p><a href="../v3.2.0/verification.json">插件技能清单及平台验证记录</a></p>
 </main><script src="./download.js" defer></script></body></html>

@@ -1,0 +1,13 @@
+{
+  "filename": "MAXx-3.2.0-Chat.zip",
+  "version": "3.2.0",
+  "transfer_sha256": "0cec9ece96907f7e53cf9c4fd44a9f52bb690d8e274b3e5958661806fcd02d51",
+  "transfer_bytes": 9201744,
+  "sealed_bytes": 9201632,
+  "offset": 37,
+  "kit_sha256": "94b3b6e018a10f02093a8bdef8ba8fbf74ad7630f9bb68e6189d10170a45e02c",
+  "plugin_files": 397,
+  "skills": 18,
+  "reference_files": 140,
+  "size": 9201604
+}
