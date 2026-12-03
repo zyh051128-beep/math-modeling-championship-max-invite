@@ -1,0 +1,15 @@
+{
+  "version": "3.2.0",
+  "transfer_sha256": "e723cc17312646d53e6b908f3af30699ae015cfe106b9194dd449deb5c9405b4",
+  "transfer_bytes": 9197446,
+  "sealed_bytes": 9197334,
+  "offset": 37,
+  "kit_sha256": "ef8ab47bceac3bbec0da04d41d5ad5ed14e484fb01637d1793e2ec74d3463f93",
+  "legacy_ticket": "kObg7Btg4mFxc2vDIFCpWZwySYPSnTLt8PgkKKydoNotT+LEyHGciT2nXpdEeQ/PDesQgvhIN2mP4JuU",
+  "installer_sha256": "6e22602d2106ca225827b24934ee5f84a4f1c7675acff4957451c32ba23a40b6",
+  "tools_sha256": "2bfdad4b5cc2c61fa1154cfe70fe492e98b19474edfdeb0741c88b2d2294a2f5",
+  "plugin_sha256": "418971ef85c39175652cbf8e66b78541d8b72f122611a1d10307332100c021ab",
+  "files": 397,
+  "skills": 18,
+  "receiver_sha256": "951c3663ba7627aa688e3420a814fd75eef3bb52a9882a4472d6ec4d8eea166d"
+}
