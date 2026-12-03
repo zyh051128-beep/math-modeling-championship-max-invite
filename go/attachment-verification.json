@@ -1,0 +1,107 @@
+{
+  "version": "3.2.0+codex.20261202",
+  "attachment": "MAXx-3.2.0-Chat.zip",
+  "sha256": "94b3b6e018a10f02093a8bdef8ba8fbf74ad7630f9bb68e6189d10170a45e02c",
+  "plugin_files": 397,
+  "skills": [
+    "skills/citation-management/SKILL.md",
+    "skills/consistency-auditor/SKILL.md",
+    "skills/contest-camcm/SKILL.md",
+    "skills/contest-computational-solver/SKILL.md",
+    "skills/contest-final-review/SKILL.md",
+    "skills/contest-paper-writing/SKILL.md",
+    "skills/contest-problem-and-model/SKILL.md",
+    "skills/contest-result-exhibits/SKILL.md",
+    "skills/contest-source-verification/SKILL.md",
+    "skills/contest-technical-translation/SKILL.md",
+    "skills/data-auditor-cleaner/SKILL.md",
+    "skills/math-modeling-championship-max/SKILL.md",
+    "skills/math-modeling-championship-maxx/SKILL.md",
+    "skills/math-modeling-championship/SKILL.md",
+    "skills/matlab-code-reviewer/SKILL.md",
+    "skills/modeling-illustration/SKILL.md",
+    "skills/scientific-visualization/SKILL.md",
+    "skills/scipilot-figure-skill/SKILL.md"
+  ],
+  "reference_files": 140,
+  "known_index_rows": {
+    "mcm-study/deep-readings.csv": 69,
+    "apmcm-study/优秀论文索引.csv": 65,
+    "camcm-study/官方优秀作品索引.csv": 2762
+  },
+  "windows": {
+    "attachment_install": {
+      "installed": true,
+      "enabled": true,
+      "verified_plugin_files": 397,
+      "skills_verified": 18,
+      "publisher_manifest_sha256": "a54e1df08c109ef45563ae24722f3df8cbba3e145fde9ac37a79271e026c5caa"
+    },
+    "windows_cmd": "FILES_INSTALLED",
+    "powershell": "FILES_INSTALLED",
+    "longest_tested_file_path": 319,
+    "environment": {
+      "status": "READY",
+      "library_count": 23,
+      "long_path_doctor_exit": 0,
+      "blocking_failures": []
+    }
+  },
+  "portable_windows": {
+    "codex_in_path": false,
+    "repeat_install": true,
+    "solver_tests_passed": 9,
+    "attachment_download_verified": true
+  },
+  "macos": [
+    {
+      "os_version": "macOS-15.8.2-arm64-arm-64bit",
+      "architecture": "arm64",
+      "verified_plugin_files": 397,
+      "runtime_tests": {
+        "direct_python_chat_attachment_install": 2,
+        "extracted_chat_shell_install": 2,
+        "independent_clean_profiles": 2,
+        "memory_cases_retrieved": 69,
+        "independent_budget_optimum": 26,
+        "enumerated_subsets": 16,
+        "portable_memory_verified": 2,
+        "reference_files_verified": 140,
+        "readable_memory_index_rows": {
+          "mcm-study/deep-readings.csv": 69,
+          "apmcm-study/优秀论文索引.csv": 65,
+          "camcm-study/官方优秀作品索引.csv": 2762
+        }
+      }
+    },
+    {
+      "os_version": "macOS-15.7.9-x86_64-i386-64bit",
+      "architecture": "x86_64",
+      "verified_plugin_files": 397,
+      "runtime_tests": {
+        "direct_python_chat_attachment_install": 2,
+        "extracted_chat_shell_install": 2,
+        "independent_clean_profiles": 2,
+        "memory_cases_retrieved": 69,
+        "independent_budget_optimum": 26,
+        "enumerated_subsets": 16,
+        "portable_memory_verified": 2,
+        "reference_files_verified": 140,
+        "readable_memory_index_rows": {
+          "mcm-study/deep-readings.csv": 69,
+          "apmcm-study/优秀论文索引.csv": 65,
+          "camcm-study/官方优秀作品索引.csv": 2762
+        }
+      }
+    }
+  ],
+  "anonymous_browser_download": {
+    "passed": true,
+    "sha256": "94b3b6e018a10f02093a8bdef8ba8fbf74ad7630f9bb68e6189d10170a45e02c"
+  },
+  "requirements": [
+    "For native registration, a local Codex client with plugin commands.",
+    "For portable use, local file access, a terminal and a supported Python interpreter.",
+    "The computing environment and licensed applications have their own external requirements."
+  ]
+}
